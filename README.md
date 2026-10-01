@@ -5,7 +5,7 @@
 
 # Shahed · Full-Stack Engineer
 
-📍 **Location:** YOUR_CITY, YOUR_COUNTRY &nbsp;|&nbsp; ✉️ **Email:** your.email@example.com
+📍 **Location:** Chattogram, Bangladesh &nbsp;|&nbsp; ✉️ **Email:** abushahedpov@gmail.com
 
 </div>
 
