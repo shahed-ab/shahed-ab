@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Abu%20Shahed%20Boyan&fontSize=46&fontColor=ffffff&desc=Junior%20MERN%20Stack%20Developer&descSize=20&descAlignY=68" alt="Abu Shahed, AI Focused MERN Stack Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Abu%20Shahed%20Boyan&fontSize=46&fontColor=ffffff&desc=Junior%20MERN%20Stack%20Developer%20%7C%20AI-Focused%20%7C%20Passionate%20About%20Building%20SaaS&descSize=18&descAlignY=68" alt="Abu Shahed, Junior MERN Stack Developer, AI-focused and passionate about building SaaS" width="100%" />
 
 📍 **Hathazari, Chattogram, Bangladesh** &nbsp;|&nbsp; ✉️ [abushahedwork@gmail.com](mailto:abushahedwork@gmail.com)
 
@@ -15,7 +15,7 @@
 
 ## 👋 About Me
 
-I am AI focused MERN stack developer who builds complete web applications, from frontend and backend to database and authentication, using Next.js, TypeScript, Node.js, and MongoDB. I also build AI-powered features such as RAG systems and LLM integrations using Python. I am looking for a developer role where I can grow and ship reliable, user-focused products.
+AI-focused junior MERN stack developer who loves building SaaS products. I build complete web applications, from frontend and backend to database and authentication, using Next.js, TypeScript, Node.js, and MongoDB. I also build AI-powered features such as RAG systems and LLM integrations using Python. I am looking for a developer role where I can grow and ship reliable, user-focused products.
 
 ## 🚀 What I'm Up To
 
