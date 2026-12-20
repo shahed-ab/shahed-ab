@@ -30,22 +30,70 @@
     }
   ],
   "stack": [
-    { "name": "JavaScript", "icon": "javascript" },
-    { "name": "TypeScript", "icon": "typescript" },
-    { "name": "Python", "icon": "python" },
-    { "name": "React", "icon": "react" },
-    { "name": "Next.js", "icon": "nextdotjs" },
-    { "name": "Tailwind", "icon": "tailwindcss" },
-    { "name": "shadcn/ui", "icon": "shadcnui" },
-    { "name": "DaisyUI", "icon": "daisyui" },
-    { "name": "Node.js", "icon": "nodedotjs" },
-    { "name": "Express", "icon": "express" },
-    { "name": "MongoDB", "icon": "mongodb" },
-    { "name": "Mongoose", "icon": "mongoose" },
-    { "name": "Git", "icon": "git" },
-    { "name": "GitHub", "icon": "github" },
-    { "name": "Stripe", "icon": "stripe" },
-    { "name": "Vercel", "icon": "vercel" }
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "shadcn/ui",
+      "icon": "shadcnui"
+    },
+    {
+      "name": "DaisyUI",
+      "icon": "daisyui"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Express",
+      "icon": "express"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb"
+    },
+    {
+      "name": "Mongoose",
+      "icon": "mongoose"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github"
+    },
+    {
+      "name": "Stripe",
+      "icon": "stripe"
+    },
+    {
+      "name": "Vercel",
+      "icon": "vercel"
+    }
   ],
   "projects": [
     {
@@ -53,28 +101,55 @@
       "url": "https://github.com/shahed-ab/fixmate-client",
       "description": "On-demand repair booking with live tracking & Stripe Checkout.",
       "language": "JavaScript",
-      "tags": ["Next.js", "MongoDB", "Stripe"]
+      "tags": [
+        "Next.js",
+        "MongoDB",
+        "Stripe"
+      ]
+    },
+    {
+      "name": "Half Story",
+      "url": "https://github.com/shahed-ab/half-story-client",
+      "description": "The Half Story, an anonymous 1-on-1 real-time chat app where strangers are paired instantly for ephemeral conversations",
+      "language": "JavaScript",
+      "tags": [
+        "Next.js",
+        "Typescript",
+        "socket.io"
+      ]
     },
     {
       "name": "studiospace-client",
       "url": "https://github.com/shahed-ab/studiospace-client",
       "description": "Peer-to-peer marketplace to book photo, film & music studios.",
       "language": "TypeScript",
-      "tags": ["Next.js", "Express", "JWT"]
+      "tags": [
+        "Next.js",
+        "Express",
+        "JWT"
+      ]
     },
     {
       "name": "bazar-dor-web",
       "url": "https://github.com/shahed-ab/bazar-dor-web",
       "description": "Daily market price tracker for groceries across Bangladesh.",
       "language": "TypeScript",
-      "tags": ["Next.js", "DaisyUI", "MongoDB"]
+      "tags": [
+        "Next.js",
+        "DaisyUI",
+        "MongoDB"
+      ]
     },
     {
       "name": "my-portfolio",
       "url": "https://my-portfolio-site-eight-bice.vercel.app/",
       "description": "Personal portfolio showcasing full-stack SaaS & AI projects.",
       "language": "TypeScript",
-      "tags": ["Portfolio", "Next.js", "Vercel"]
+      "tags": [
+        "Portfolio",
+        "Next.js",
+        "Vercel"
+      ]
     }
   ],
   "links": [
@@ -113,7 +188,13 @@
       "border": "#D0DDEC",
       "text": "#0B1526",
       "muted": "#556780",
-      "squares": ["#E1EAF5", "#B9D4F7", "#6EA8F0", "#1A66E1", "#0B3E9A"],
+      "squares": [
+        "#E1EAF5",
+        "#B9D4F7",
+        "#6EA8F0",
+        "#1A66E1",
+        "#0B3E9A"
+      ],
       "portrait": [
         "#CFE0F6",
         "#A7C6F0",
@@ -129,7 +210,13 @@
       "border": "#1B2840",
       "text": "#F2F6FC",
       "muted": "#8CA0BA",
-      "squares": ["#111C2E", "#123060", "#1A52A8", "#2A78F0", "#68B0FF"],
+      "squares": [
+        "#111C2E",
+        "#123060",
+        "#1A52A8",
+        "#2A78F0",
+        "#68B0FF"
+      ],
       "portrait": [
         "#112344",
         "#15346A",
@@ -160,11 +247,31 @@
       "followers": 28
     },
     "languages": [
-      { "name": "TypeScript", "percent": 42, "color": "#3178C6" },
-      { "name": "JavaScript", "percent": 31, "color": "#F1E05A" },
-      { "name": "Python", "percent": 15, "color": "#3572A5" },
-      { "name": "CSS", "percent": 8, "color": "#663399" },
-      { "name": "HTML", "percent": 4, "color": "#E34C26" }
+      {
+        "name": "TypeScript",
+        "percent": 42,
+        "color": "#3178C6"
+      },
+      {
+        "name": "JavaScript",
+        "percent": 31,
+        "color": "#F1E05A"
+      },
+      {
+        "name": "Python",
+        "percent": 15,
+        "color": "#3572A5"
+      },
+      {
+        "name": "CSS",
+        "percent": 8,
+        "color": "#663399"
+      },
+      {
+        "name": "HTML",
+        "percent": 4,
+        "color": "#E34C26"
+      }
     ]
   }
 }
