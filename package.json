@@ -1,0 +1,16 @@
+{
+  "name": "shahed-ab-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.34.5",
+    "simple-icons": "15.16.0",
+    "subset-font": "2.4.0"
+  }
+}

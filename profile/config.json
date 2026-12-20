@@ -1,0 +1,170 @@
+{
+  "username": "shahed-ab",
+  "headerName": "SHAHED",
+  "fullName": "Abu Shahed",
+  "role": "AI-focused junior MERN stack developer building SaaS",
+  "location": "Hathazari, Chattogram, Bangladesh",
+  "photo": "profile/photo.png",
+  "photoCrop": {
+    "left": 0.25,
+    "top": 0.26,
+    "size": 0.42
+  },
+  "fontPath": "profile/fonts/JetBrainsMono-Regular.ttf",
+  "about": [
+    {
+      "message": "feat: building AI-powered tools & a memory assistant in Python",
+      "date": "today"
+    },
+    {
+      "message": "refactor: going deeper into Next.js & full-stack architecture",
+      "date": "this week"
+    },
+    {
+      "message": "docs: upgrading portfolio & shipping project documentation",
+      "date": "last month"
+    },
+    {
+      "message": "init: started building full-stack web apps & SaaS products",
+      "date": "origin"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "shadcn/ui", "icon": "shadcnui" },
+    { "name": "DaisyUI", "icon": "daisyui" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Mongoose", "icon": "mongoose" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Stripe", "icon": "stripe" },
+    { "name": "Vercel", "icon": "vercel" }
+  ],
+  "projects": [
+    {
+      "name": "fixmate-client",
+      "url": "https://github.com/shahed-ab/fixmate-client",
+      "description": "On-demand repair booking with live tracking & Stripe Checkout.",
+      "language": "JavaScript",
+      "tags": ["Next.js", "MongoDB", "Stripe"]
+    },
+    {
+      "name": "studiospace-client",
+      "url": "https://github.com/shahed-ab/studiospace-client",
+      "description": "Peer-to-peer marketplace to book photo, film & music studios.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Express", "JWT"]
+    },
+    {
+      "name": "bazar-dor-web",
+      "url": "https://github.com/shahed-ab/bazar-dor-web",
+      "description": "Daily market price tracker for groceries across Bangladesh.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "DaisyUI", "MongoDB"]
+    },
+    {
+      "name": "my-portfolio",
+      "url": "https://my-portfolio-site-eight-bice.vercel.app/",
+      "description": "Personal portfolio showcasing full-stack SaaS & AI projects.",
+      "language": "TypeScript",
+      "tags": ["Portfolio", "Next.js", "Vercel"]
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "handle": "in/abushahed",
+      "url": "https://www.linkedin.com/in/abushahed/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Portfolio",
+      "handle": "visit site",
+      "url": "https://my-portfolio-site-eight-bice.vercel.app/",
+      "icon": "globe"
+    },
+    {
+      "label": "X",
+      "handle": "@shahedautomates",
+      "url": "https://x.com/shahedautomates",
+      "icon": "x"
+    },
+    {
+      "label": "Email",
+      "handle": "abushahedwork",
+      "url": "mailto:abushahedwork@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "done": "Everything up-to-date"
+  },
+  "colors": {
+    "light": {
+      "card": "#F2F6FC",
+      "border": "#D0DDEC",
+      "text": "#0B1526",
+      "muted": "#556780",
+      "squares": ["#E1EAF5", "#B9D4F7", "#6EA8F0", "#1A66E1", "#0B3E9A"],
+      "portrait": [
+        "#CFE0F6",
+        "#A7C6F0",
+        "#79A8E8",
+        "#4A84DE",
+        "#215EC7",
+        "#104099",
+        "#07225A"
+      ]
+    },
+    "dark": {
+      "card": "#090E18",
+      "border": "#1B2840",
+      "text": "#F2F6FC",
+      "muted": "#8CA0BA",
+      "squares": ["#111C2E", "#123060", "#1A52A8", "#2A78F0", "#68B0FF"],
+      "portrait": [
+        "#112344",
+        "#15346A",
+        "#1B4C9C",
+        "#266CD6",
+        "#4B93F5",
+        "#7DB5FF",
+        "#B5D6FF"
+      ]
+    }
+  },
+  "languageColors": {
+    "TypeScript": "#3178C6",
+    "JavaScript": "#F1E05A",
+    "Python": "#3572A5",
+    "CSS": "#663399",
+    "HTML": "#E34C26",
+    "Other": "#6E85A3"
+  },
+  "sampleData": {
+    "isSample": true,
+    "stats": {
+      "commits": 412,
+      "prs": 38,
+      "issues": 19,
+      "stars": 24,
+      "repos": 16,
+      "followers": 28
+    },
+    "languages": [
+      { "name": "TypeScript", "percent": 42, "color": "#3178C6" },
+      { "name": "JavaScript", "percent": 31, "color": "#F1E05A" },
+      { "name": "Python", "percent": 15, "color": "#3572A5" },
+      { "name": "CSS", "percent": 8, "color": "#663399" },
+      { "name": "HTML", "percent": 4, "color": "#E34C26" }
+    ]
+  }
+}
