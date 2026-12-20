@@ -58,26 +58,34 @@
   <img alt="fixmate-client: On-demand repair booking with live tracking &amp; Stripe Checkout." src="./profile/cards/project-1-light.svg" width="49%" />
 </picture>
 </a>
-<a href="https://github.com/shahed-ab/studiospace-client">
+<a href="https://github.com/shahed-ab/half-story-client">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg" />
-  <img alt="studiospace-client: Peer-to-peer marketplace to book photo, film &amp; music studios." src="./profile/cards/project-2-light.svg" width="49%" />
+  <img alt="Half Story: The Half Story, an anonymous 1-on-1 real-time chat app where strangers are paired instantly for ephemeral conversations" src="./profile/cards/project-2-light.svg" width="49%" />
 </picture>
 </a>
 
-<a href="https://github.com/shahed-ab/bazar-dor-web">
+<a href="https://github.com/shahed-ab/studiospace-client">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg" />
-  <img alt="bazar-dor-web: Daily market price tracker for groceries across Bangladesh." src="./profile/cards/project-3-light.svg" width="49%" />
+  <img alt="studiospace-client: Peer-to-peer marketplace to book photo, film &amp; music studios." src="./profile/cards/project-3-light.svg" width="49%" />
 </picture>
 </a>
-<a href="https://my-portfolio-site-eight-bice.vercel.app/">
+<a href="https://github.com/shahed-ab/bazar-dor-web">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-4-light.svg" />
-  <img alt="my-portfolio: Personal portfolio showcasing full-stack SaaS &amp; AI projects." src="./profile/cards/project-4-light.svg" width="49%" />
+  <img alt="bazar-dor-web: Daily market price tracker for groceries across Bangladesh." src="./profile/cards/project-4-light.svg" width="49%" />
+</picture>
+</a>
+
+<a href="https://my-portfolio-site-eight-bice.vercel.app/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-5-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-5-light.svg" />
+  <img alt="my-portfolio: Personal portfolio showcasing full-stack SaaS &amp; AI projects." src="./profile/cards/project-5-light.svg" width="49%" />
 </picture>
 </a>
 
